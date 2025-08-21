@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>📞 Перехід з онлайн-потоку → Професійний курс</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#fff; margin:0; padding:24px; color:#111; }
+    h1 { margin:0 0 16px; font-size:28px; }
+    h2 { margin:0 0 10px; font-size:22px; }
+    .lead { color:#444; line-height:1.55; }
+    .buttons { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+    .buttons button {
+      padding:10px 14px; border:none; border-radius:8px; cursor:pointer;
+      background:#4CAF50; color:#fff; font-weight:600;
+    }
+    .buttons button:hover { background:#3d9642; }
+    .section { display:none; padding:18px; border:1px solid #eee; border-radius:12px; }
+    .section.active { display:block; }
+    ul { margin:10px 0 0 18px; }
+    .note { background:#f7f9fb; border:1px solid #e5eef7; padding:12px; border-radius:10px; }
+    .cta { background:#fff9e6; border:1px solid #ffe5a3; padding:12px; border-radius:10px; }
+    .q { font-weight:600; margin-top:8px; }
+    .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .row a, .row button {
+      padding:10px 14px; border:none; border-radius:8px; cursor:pointer;
+      background:#0a66c2; color:#fff; font-weight:600; text-decoration:none;
+    }
+    .row a.outline, .row button.outline {
+      background:#fff; color:#0a66c2; border:2px solid #0a66c2;
+    }
+    .muted { color:#666; }
+  </style>
+</head>
+<body>
+
+<h1>📞 Скрипт продажів: Перехід з онлайн-потоку на професійний курс</h1>
+
+<div class="buttons">
+  <button onclick="showSection('greeting')">👋 Привітання</button>
+  <button onclick="showSection('offer')">🎓 Пропозиція</button>
+  <button onclick="showSection('skills')">🛠 Навички</button>
+  <button onclick="showSection('diplomas')">🏆 Сертифікація</button>
+  <button onclick="showSection('price')">💰 Ціна</button>
+  <button onclick="showSection('value')">💡  Цінність</button>
+  <button onclick="showSection('cta')">✅ Заклик до дії</button>
+  <button onclick="showSection('objections')">🛠  Заперечення</button>
+  <button onclick="showSection('closing')">📩 Завершення</button>
+</div>
+
+<!-- 1) Привітання та встановлення контакту -->
+<section id="greeting" class="section active">
+  <h2>👋  Привітання та встановлення контакту</h2>
+  <p class="lead">
+    Добрий день, <strong>[ім’я]</strong>! Це <strong>[ваше ім’я]</strong> з міжнародної школи <strong>Expert X</strong>.
+    Ви недавно приєдналися до нашого онлайн-потоку про підлітків.
+  </p>
+  <p class="lead">Скажіть, будь ласка, чи змогли бути на ефірах? Що саме використовуєте у практиці\житті з пройдених тем?</p>
+  <div class="note">
+    <span class="muted">(дочекатися відповіді, підкреслити позитив)</span><br>
+    — Дуже приємно чути! Нашим студентам завжди важливо ділитися враженнями.
+  </div>
+  
+</section>
+
+<!-- 2) Перехід до пропозиції -->
+<section id="offer" class="section">
+  <h2>⚡ Від вау-ефекту до професійного рівня</h2>
+  <p class="lead">
+    Ви вже відчули <strong>користь від онлайн-потоку «PRO підлітків»</strong> — зрозуміли важливі речі, 
+    отримали інсайти та нові інструменти. Це справді крутий старт!
+  </p>
+
+  <div class="note">
+    <p><strong>Але після потоку у багатьох виникає відчуття:</strong></p>
+    <ul>
+      <li>«Я хочу <strong>більше практики</strong>, бо теорія без закріплення швидко забувається».</li>
+      <li>«Цього недостатньо, щоб <strong>працювати з клієнтами впевнено</strong> чи брати складніші кейси».</li>
+      <li>«Я боюсь, що <strong>зупинюся на рівні “для себе”</strong> і не зможу зробити крок далі».</li>
+    </ul>
+  </div>
+
+  <p class="lead">
+    І саме тут рішенням стає наша <strong>професійна програма з дитячої психології та арт-терапії</strong>:
+  </p>
+  <ul>
+    <li>Повноцінне навчання з дипломом і сертифікатом міжнародного зразка.</li>
+    <li>Заглиблення в підліткову психологію, арт-терапію, психосоматику.</li>
+    <li>Живі заняття та супервізії з експертами-практиками. Серед них — <strong>Карина Тухтарова</strong>, ведуча потоку «PRO підлітків», яка отримує лише позитивні відгуки.</li>
+  </ul>
+
+</section>
+<section id="skills" class="section">
+  <h2>🎯 Які навички ви отримаєте після навчання</h2>
+  <ul>
+    <li>Вміння проводити консультації з дітьми та підлітками</li>
+    <li>Навички арт-терапії, дитячої та сімейної психології</li>
+    <li>Робота з психосоматикою, емоціями та психотравмами</li>
+    <li>Практика логопедії та логопедичного тейпування</li>
+    <li>Діагностика та супровід дітей з особливостями розвитку</li>
+    <li>Проведення індивідуальних і групових сесій</li>
+    <li>Побудова довіри та ефективної комунікації з батьками</li>
+  </ul>
+</section>
+
+<section id="diplomas" class="section">
+  <h2>🏆 Ви отримуєте 3 рівні сертифікації</h2>
+  <ul>
+    <li><strong>Диплом школи Expert</strong> — підтвердження кваліфікації психолога</li>
+    <li><strong>Міжнародний диплом Mini-MBA</strong> — визнання у 93 країнах</li>
+    <li><strong>Сертифікація МОН</strong> (5 кредитів від КНЕУ) — державний стандарт</li>
+  </ul>
+</section>
+
+<section id="price" class="section">
+  <h2>💰 Вартість навчання</h2>
+  <p class="lead">Спеціальна ціна діє тільки <strong>сьогодні та завтра</strong>:</p>
+  <div class="cta">
+    <p style="font-size:20px; margin:0;">
+      <b>27 500 грн</b> <span style="color:#888; text-decoration:line-through;">35 000 грн</span>
+    </p>
+    <p class="muted">Можлива оплата частинами через Monobank або PrivatBank</p>
+  </div>
+  <div class="row">
+    <a class="outline" >Забронювати місце</a>
+    <a class="outline"  >Оплата частинами Monobank</a>
+    <a class="outline" >Оплата частинами PrivatBank</a>
+  </div>
+</section>
+
+<!-- 3) Створення цінності -->
+<section id="value" class="section">
+  <h2>💡 Створення цінності</h2>
+  <p class="lead">Чому це може бути корисно саме вам:</p>
+  <ul>
+    <li><strong>Батько/мати</strong> — краще зрозумієте дітей і зможете будувати здорові стосунки.</li>
+    <li><strong>Педагог/психолог/плануєте зміну професії</strong> — дієві інструменти для роботи з дітьми та підлітками.</li>
+    <li><strong>Інвестиція в майбутнє</strong>: хто розуміє дітей — має сильну позицію завтра.</li>
+  </ul>
+  
+</section>
+
+<!-- 4) Заклик до дії -->
+<section id="cta" class="section">
+  <h2>✅  Заклик до дії</h2>
+  <div class="cta">
+    <p class="lead">
+      Пропоную не зупинятися тільки на онлайн-потоці, а перейти на <strong>професійний курс</strong>.<br>
+      Зараз діє <strong>[знижка / бонус / можливість розтермінування]</strong>.
+    </p>
+    <ul>
+      <li>Monobank / PrivatBank — <strong>оплата частинами</strong> без переплат.</li>
+      <li><strong>Повна оплата</strong> за реквізитами школи.</li>
+    </ul>
+  </div>
+  <p class="q">Скажіть, вам цікаво, щоб я надіслав програму та деталі вартості?</p>
+  
+</section>
+
+<!-- 5) Відпрацювання заперечень -->
+<section id="objections" class="section">
+  <h2>🛠 5) Відпрацювання заперечень</h2>
+  <ul>
+    <li><strong>«Дорого»</strong> → «Розумію, інвестиція завжди важлива. Ми надаємо можливість оплатити в розтермінування, а диплом і знання залишаться з вами назавжди».</li>
+    <li><strong>«Немає часу»</strong> → «Курс побудований гнучко: заняття можна проходити онлайн у зручний час. Ви навчаєтесь у своєму темпі».</li>
+    <li><strong>«Я не професіонал»</strong> → «І це чудово! Ми починаємо з бази, багато студентів приходять “з нуля”. Ви отримаєте всі інструменти поступово».</li>
+  </ul>
+ 
+</section>
+
+<!-- 6) Завершення розмови -->
+<section id="closing" class="section">
+  <h2>📩 6) Завершення розмови</h2>
+  <p class="lead">
+    Одразу можу надіслати <strong>програму</strong> і <strong>варіанти оплати</strong> в Telegram.<br>
+    Зручно буде?
+  </p>
+  
+</section>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    const el = document.getElementById(id);
+    if (el) el.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
+
